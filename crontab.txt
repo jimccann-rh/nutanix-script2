@@ -1,0 +1,1 @@
+0 9 * * 0 /home/ec2-user/autoclean.sh >/dev/null 2>&1
